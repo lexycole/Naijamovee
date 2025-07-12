@@ -1,36 +1,72 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+## Project Title
+NaijaMovee
+Founder: Taiwo Sunday
 
-## Getting Started
+1. User Registration & Login (with roles)
+Allow two types of users:
+- Business Users (Fleet Owners / Logistics Managers)
+- Drivers / Transport Operators
+### Features:
+- Email or phone number signup
+- Secure login with password (option to add OTP later)
+- Role-based dashboard (Business vs Driver)
 
-First, run the development server:
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+2. Business Dashboard
+Main interface for logistics companies or SMEs to manage shipments.
+### Features:
+- "Create Shipment" form:
+- Pickup location
+- Delivery location
+- Type of goods
+- Vehicle type required
+- Budget/Rate
+- Shipment history table
+- Shipment status tracker (Pending, In Progress, Delivered)
+- Driver assignment view
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+3. Driver Dashboard
+Simple view for drivers to accept and complete delivery tasks.
+### Features:
+- View list of available shipments
+- Accept or reject a delivery
+- Mark delivery as “Picked Up” and “Delivered”
+- See delivery details (locations, goods, client)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
-## Learn More
+4. Real-Time Tracking (Lite Version)
+- Use Google Maps or Mapbox API to show driver's live location
+- Allow business user to track current shipment on a map
+- Add a basic “ETA” estimation logic (manual or via API)
 
-To learn more about Next.js, take a look at the following resources:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+5. Blockchain Log (Testnet or Mock)
+- For each completed shipment, log a summary record to a blockchain (or simulate with a JSON hash + time stamp)
+- Display public transaction ID on the delivery confirmation page
+ (This can use a testnet like Oasis or a simple mock that mimics future smart contracts.)
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+6. Delivery Receipt Page (Optional for MVP)
+- Generate a summary page after delivery with:
+- Date/time
+- Driver name
+- Business name
+- GPS summary
+- Blockchain proof ID (testnet hash or simulation)
 
-## Deploy on Vercel
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+7. Admin Dashboard (Internal Use Only)
+For you and your small team to manage everything behind the scenes.
+Features:
+- View all users (businesses + drivers)
+- Approve or deactivate users
+- View all shipment records
+- Edit or remove shipments
+- Simple activity logs
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+8. Basic Notifications 
+- Email or SMS when a delivery is accepted or marked completed
+- You can integrate Twilio, Firebase, or just email for now.
+
+### SWE: Akinro Olawale
